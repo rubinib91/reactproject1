@@ -1,0 +1,42 @@
+*{box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+.banner{
+background-color: rgb(7, 188, 188);
+color:white;
+height:200px;
+width: 100%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-weight: bolder;
+font-size: 20px;
+ margin: 20px;
+
+}
+.image img{
+  height: 150px;
+  width: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+
+}
+.students{
+        font-size: 20px;
+        color: white;
+        background-color: rgb(7, 188, 188);
+        height: 300px;
+        width: 100%;
+        margin: 20px;
+        text-align: center;
+        padding: 10px;
+      }
+    
+
+
+
+
